@@ -2,7 +2,7 @@
 
 Panel web para una papelería ficticia con tres sucursales. Responde tres preguntas: cómo van las ventas, qué se está agotando y cuánto conviene pedir.
 
-**Demo:** agrega aquí tu enlace de GitHub Pages
+**Demo:** https://prichacon.github.io/panel-ventas-inventario/
 
 ## El problema
 
