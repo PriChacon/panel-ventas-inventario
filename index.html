@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel de ventas e inventario</title>
+<meta name="claude:search" content="Panel interactivo de ventas e inventario para una papelería ficticia con tres sucursales. Muestra ventas, utilidad, existencias y pedidos sugeridos, y permite registrar ventas, entradas y ajustes o importar un CSV. Diseño de cuaderno rayado en azul tinta. También: dashboard, punto de venta, control de stock, reposición.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header>
+  <div class="in">
+    <a class="marca" href="#resumen">Papelería Renglón</a>
+    <span id="corte"></span>
+    <nav id="nav" aria-label="Secciones">
+      <a href="#resumen">Resumen</a><a href="#ventas">Ventas</a><a href="#inventario">Inventario</a>
+      <a href="#reposicion">Reposición</a><a href="#registrar">Registrar</a><a href="#datos">Datos</a>
+    </nav>
+  </div>
+</header>
+<form id="filtros" class="in" aria-label="Filtros">
+  <label id="l-periodo">Período<select id="f-periodo"><option value="30">Últimos 30 días</option><option value="90">Últimos 90 días</option><option value="anio">Este año</option><option value="todo">Todo</option></select></label>
+  <label>Sucursal<select id="f-suc"></select></label>
+  <label>Categoría<select id="f-cat"></select></label>
+</form>
+<main id="vista" class="in"><p>Cargando las ventas…</p></main>
+<footer><div class="in">Desarrollado por Priscilla Chacón Conejo. La empresa y todos los datos de ejemplo son ficticios.</div></footer>
+<dialog id="detalle" aria-labelledby="d-titulo"></dialog>
+<div id="aviso" role="status" aria-live="polite"></div>
+<div id="globo" hidden></div>
+<script src="js/datos.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/graficos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,675 @@
+{
+ "ventas_por_mes": [
+  [
+   "2025-01",
+   1629,
+   13717650,
+   5590160
+  ],
+  [
+   "2025-02",
+   1301,
+   10647350,
+   4330260
+  ],
+  [
+   "2025-03",
+   812,
+   6385600,
+   2577810
+  ],
+  [
+   "2025-04",
+   585,
+   4563650,
+   1840410
+  ],
+  [
+   "2025-05",
+   687,
+   5466400,
+   2219940
+  ],
+  [
+   "2025-06",
+   715,
+   5873900,
+   2399190
+  ],
+  [
+   "2025-07",
+   831,
+   6817100,
+   2754440
+  ],
+  [
+   "2025-08",
+   768,
+   6165850,
+   2519550
+  ],
+  [
+   "2025-09",
+   696,
+   5713850,
+   2321970
+  ],
+  [
+   "2025-10",
+   758,
+   5971350,
+   2439340
+  ],
+  [
+   "2025-11",
+   652,
+   5355200,
+   2167320
+  ],
+  [
+   "2025-12",
+   923,
+   7591000,
+   3095370
+  ],
+  [
+   "2026-01",
+   1727,
+   13602900,
+   5601490
+  ],
+  [
+   "2026-02",
+   1451,
+   12465650,
+   5139430
+  ],
+  [
+   "2026-03",
+   919,
+   7785000,
+   3198990
+  ],
+  [
+   "2026-04",
+   700,
+   5937900,
+   2424260
+  ],
+  [
+   "2026-05",
+   709,
+   5943200,
+   2444500
+  ],
+  [
+   "2026-06",
+   780,
+   6618500,
+   2712050
+  ],
+  [
+   "2026-07",
+   919,
+   7975650,
+   3280830
+  ],
+  [
+   "2026-08",
+   836,
+   7189200,
+   2970660
+  ],
+  [
+   "2026-09",
+   722,
+   6370450,
+   2614610
+  ],
+  [
+   "2026-10",
+   748,
+   6289850,
+   2582080
+  ],
+  [
+   "2026-11",
+   726,
+   6314450,
+   2577640
+  ],
+  [
+   "2026-12",
+   711,
+   6389500,
+   2641170
+  ]
+ ],
+ "crecimiento_por_sucursal": [
+  [
+   "San José",
+   15317950,
+   18818750,
+   22.9
+  ],
+  [
+   "Heredia",
+   11961350,
+   13879650,
+   16.0
+  ],
+  [
+   "Cartago",
+   8693650,
+   7830700,
+   -9.9
+  ]
+ ],
+ "clasificacion_abc": [
+  [
+   "PAP-01",
+   "Resma de papel carta",
+   8628450,
+   9.3,
+   "A"
+  ],
+  [
+   "ART-01",
+   "Lápices de color, caja de 24",
+   5381600,
+   15.1,
+   "A"
+  ],
+  [
+   "MOC-01",
+   "Mochila escolar",
+   5370750,
+   20.9,
+   "A"
+  ],
+  [
+   "CUA-02",
+   "Cuaderno resorte universitario",
+   5073950,
+   26.3,
+   "A"
+  ],
+  [
+   "MOC-02",
+   "Mochila para portátil",
+   4104950,
+   30.7,
+   "A"
+  ],
+  [
+   "OFI-06",
+   "Memoria USB 64 GB",
+   3845800,
+   34.9,
+   "A"
+  ],
+  [
+   "CUA-01",
+   "Cuaderno cosido 100 hojas",
+   3798000,
+   39.0,
+   "A"
+  ],
+  [
+   "ESC-01",
+   "Bolígrafo azul, caja de 12",
+   3323700,
+   42.6,
+   "A"
+  ],
+  [
+   "ESC-05",
+   "Resaltadores, juego de 4",
+   3303000,
+   46.1,
+   "A"
+  ],
+  [
+   "PAP-04",
+   "Carpeta de argollas",
+   3198750,
+   49.6,
+   "A"
+  ],
+  [
+   "OFI-05",
+   "Calculadora científica",
+   2961400,
+   52.7,
+   "A"
+  ],
+  [
+   "ESC-03",
+   "Lápiz grafito HB, paquete de 6",
+   2673750,
+   55.6,
+   "A"
+  ],
+  [
+   "MOC-03",
+   "Estuche de dos cierres",
+   2524500,
+   58.3,
+   "A"
+  ],
+  [
+   "OFI-03",
+   "Notas adhesivas, 4 blocs",
+   2482500,
+   61.0,
+   "A"
+  ],
+  [
+   "ART-02",
+   "Acuarelas, 12 tonos",
+   2381850,
+   63.6,
+   "A"
+  ],
+  [
+   "PAP-02",
+   "Papel de color, 100 hojas",
+   2308850,
+   66.1,
+   "A"
+  ],
+  [
+   "ART-03",
+   "Témperas, juego de 6",
+   2298100,
+   68.5,
+   "A"
+  ],
+  [
+   "ESC-02",
+   "Bolígrafo de gel",
+   2121000,
+   70.8,
+   "A"
+  ],
+  [
+   "CUA-03",
+   "Cuaderno de dibujo A4",
+   2111200,
+   73.1,
+   "A"
+  ],
+  [
+   "CUA-04",
+   "Cuaderno cuadriculado 80 hojas",
+   2054700,
+   75.3,
+   "A"
+  ],
+  [
+   "OFI-04",
+   "Cinta adhesiva, 3 rollos",
+   1938000,
+   77.4,
+   "A"
+  ],
+  [
+   "CUA-06",
+   "Agenda anual",
+   1915200,
+   79.5,
+   "A"
+  ],
+  [
+   "CUA-05",
+   "Libreta de notas A5",
+   1781450,
+   81.4,
+   "A"
+  ],
+  [
+   "PAP-05",
+   "Fundas plásticas, paquete de 50",
+   1710800,
+   83.2,
+   "B"
+  ],
+  [
+   "ART-06",
+   "Pega blanca 250 ml",
+   1708800,
+   85.1,
+   "B"
+  ],
+  [
+   "PAP-03",
+   "Carpeta con elástico",
+   1645000,
+   86.8,
+   "B"
+  ],
+  [
+   "ESC-04",
+   "Portaminas 0,5 mm",
+   1570800,
+   88.5,
+   "B"
+  ],
+  [
+   "MOC-04",
+   "Lonchera térmica",
+   1479000,
+   90.1,
+   "B"
+  ],
+  [
+   "OFI-01",
+   "Engrapadora de escritorio",
+   1350000,
+   91.6,
+   "B"
+  ],
+  [
+   "PAP-06",
+   "Sobres manila, paquete de 25",
+   1313300,
+   93.0,
+   "B"
+  ],
+  [
+   "ART-05",
+   "Plastilina, 10 barras",
+   1247750,
+   94.3,
+   "B"
+  ],
+  [
+   "ESC-07",
+   "Corrector en cinta",
+   1219400,
+   95.6,
+   "B"
+  ],
+  [
+   "ESC-06",
+   "Marcador permanente",
+   1154600,
+   96.9,
+   "C"
+  ],
+  [
+   "ART-07",
+   "Tijeras escolares",
+   1109250,
+   98.1,
+   "C"
+  ],
+  [
+   "ART-04",
+   "Pinceles, juego de 5",
+   1029000,
+   99.2,
+   "C"
+  ],
+  [
+   "OFI-02",
+   "Grapas, caja de 5.000",
+   763100,
+   100.0,
+   "C"
+  ]
+ ],
+ "existencias_bajo_minimo": [
+  [
+   "Cartago",
+   "CUA-01",
+   "Cuaderno cosido 100 hojas",
+   0,
+   1.22,
+   0.0,
+   9
+  ],
+  [
+   "Heredia",
+   "ART-07",
+   "Tijeras escolares",
+   0,
+   0.85,
+   0.0,
+   21
+  ],
+  [
+   "Heredia",
+   "OFI-02",
+   "Grapas, caja de 5.000",
+   0,
+   0.67,
+   0.0,
+   14
+  ],
+  [
+   "San José",
+   "MOC-01",
+   "Mochila escolar",
+   0,
+   0.33,
+   0.0,
+   21
+  ],
+  [
+   "Heredia",
+   "ART-04",
+   "Pinceles, juego de 5",
+   0,
+   0.27,
+   0.0,
+   14
+  ],
+  [
+   "San José",
+   "MOC-04",
+   "Lonchera térmica",
+   0,
+   0.13,
+   0.0,
+   21
+  ],
+  [
+   "San José",
+   "ART-07",
+   "Tijeras escolares",
+   5,
+   1.37,
+   3.7,
+   21
+  ],
+  [
+   "Cartago",
+   "CUA-04",
+   "Cuaderno cuadriculado 80 hojas",
+   3,
+   0.78,
+   3.8,
+   9
+  ],
+  [
+   "Heredia",
+   "MOC-01",
+   "Mochila escolar",
+   1,
+   0.27,
+   3.8,
+   21
+  ],
+  [
+   "San José",
+   "MOC-03",
+   "Estuche de dos cierres",
+   3,
+   0.7,
+   4.3,
+   21
+  ],
+  [
+   "Cartago",
+   "OFI-03",
+   "Notas adhesivas, 4 blocs",
+   2,
+   0.38,
+   5.2,
+   5
+  ],
+  [
+   "Heredia",
+   "OFI-01",
+   "Engrapadora de escritorio",
+   2,
+   0.28,
+   7.1,
+   14
+  ],
+  [
+   "Heredia",
+   "MOC-02",
+   "Mochila para portátil",
+   1,
+   0.13,
+   7.5,
+   21
+  ],
+  [
+   "San José",
+   "CUA-03",
+   "Cuaderno de dibujo A4",
+   5,
+   0.62,
+   8.1,
+   9
+  ],
+  [
+   "San José",
+   "ART-06",
+   "Pega blanca 250 ml",
+   14,
+   1.68,
+   8.3,
+   5
+  ],
+  [
+   "San José",
+   "ART-02",
+   "Acuarelas, 12 tonos",
+   10,
+   0.9,
+   11.1,
+   14
+  ],
+  [
+   "Heredia",
+   "CUA-02",
+   "Cuaderno resorte universitario",
+   15,
+   1.3,
+   11.5,
+   9
+  ],
+  [
+   "Cartago",
+   "ESC-02",
+   "Bolígrafo de gel",
+   9,
+   0.75,
+   12.0,
+   14
+  ],
+  [
+   "Cartago",
+   "ART-03",
+   "Témperas, juego de 6",
+   7,
+   0.47,
+   15.0,
+   14
+  ],
+  [
+   "San José",
+   "ART-03",
+   "Témperas, juego de 6",
+   17,
+   1.1,
+   15.5,
+   14
+  ],
+  [
+   "San José",
+   "ESC-07",
+   "Corrector en cinta",
+   18,
+   1.13,
+   15.9,
+   14
+  ],
+  [
+   "San José",
+   "OFI-01",
+   "Engrapadora de escritorio",
+   7,
+   0.37,
+   19.1,
+   14
+  ],
+  [
+   "Cartago",
+   "ART-02",
+   "Acuarelas, 12 tonos",
+   5,
+   0.25,
+   20.0,
+   14
+  ],
+  [
+   "Cartago",
+   "MOC-04",
+   "Lonchera térmica",
+   2,
+   0.1,
+   20.0,
+   21
+  ],
+  [
+   "Heredia",
+   "ESC-06",
+   "Marcador permanente",
+   15,
+   0.72,
+   20.9,
+   14
+  ],
+  [
+   "Cartago",
+   "ART-07",
+   "Tijeras escolares",
+   11,
+   0.43,
+   25.4,
+   21
+  ]
+ ],
+ "valor_del_inventario": [
+  [
+   "San José",
+   1156,
+   2007550
+  ],
+  [
+   "Heredia",
+   877,
+   1583770
+  ],
+  [
+   "Cartago",
+   487,
+   1038580
+  ]
+ ]
+}
